@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Jualan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+  <h2>Selamat Datang</h2>
+  <input type="text" id="username" placeholder="Masukkan Nama Kamu">
+  <button onclick="login()">Masuk</button>
+</div>
+
+<!-- WEBSITE -->
+<div id="website" class="hidden">
+
+<header class="header">
+  <div class="header-inner">
+    <h1>Halo, <span id="userName"></span> 👋</h1>
+    <nav>
+      <a href="#digital">Produk</a>
+      <a href="#topup">Top Up</a>
+      <a href="#jasa">Jasa</a>
+      <a href="#turnamen">Turnamen</a>
+      <a href="#kontak">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<section id="digital" class="fade-up">
+  <h2 class="section-title">PRODUK TIKTOK</h2>
+  <p class="center-text">Produk yang mungkin kamu cari di tiktokshop</p>
+  <div class="card-section">
+    <div class="slider">
+      <img src="tiktok1.jpeg">
+      <img src="tikok2.jpeg">
+      <img src="tiktok2.jpeg">
+    </div>
+    <a href="https://vt.tokopedia.com/t/ZSHKnnr6TFkwb-Kh0oH/" class="btn-glow">Kunjungi Toko</a>
+  </div>
+</section>
+
+<section id="topup" class="fade-up">
+  <h2 class="section-title">TOP UP GAME</h2>
+  <p class="center-text">Tempat Top Up Game Terpercaya dan 100% Aman.</p>
+  <div class="card-section">
+    <div class="slider">
+      <img src="ff lapak gaming.jpeg">
+      <img src="ml lapak gaming.jpeg">
+      <img src="hok lapak gaming.jpeg">
+    </div>
+    <a href="https://www.lapakgaming.com/id-id?utm_source=Affiliate&utm_medium=LGA&utm_campaign=MUHLGCS60" target="_blank" class="btn-glow">
+      Buka LapakGaming
+    </a>
+  </div>
+</section>
+
+<section id="jasa" class="fade-up">
+  <h2 class="section-title">Jasa Desain & Edit</h2>
+
+  <div class="jasa-grid">
+    <div class="jasa-card fade-up"><img src="lukis digital.jpg"><h3>Digital Art</h3><p>Melukiskan atau menggambarkan karya dalam bentuk digital.</p></div>
+    <div class="jasa-card fade-up"><img src="Grafis Designer.jpeg"><h3>Desain Grafis</h3><p>Mendesain sebuah logo atau mendesain sebuah jersey.</p></div>
+    <div class="jasa-card fade-up"><img src="Desain PPT.jpeg"><h3>Desain PowerPoint</h3><p>Mendesain sebuah powerpoint agar presentasi menarik.</p></div>
+    <div class="jasa-card fade-up"><img src="edit videofoto.jpeg"><h3>Edit Visual</h3><p>Poster, Foto, dan Video sesuai kebutuhan.</p></div>
+  </div>
+
+  <form id="orderForm" class="fade-up">
+    <input type="text" id="produk" placeholder="Nama Produk">
+    <input type="number" id="harga" placeholder="Nego Harga (min 10000)">
+    <textarea id="catatan" placeholder="Catatan"></textarea>
+    <button>Order Jasa Sekarang</button>
+  </form>
+</section>
+
+<section id="turnamen" class="fade-up">
+  <h2 class="section-title">TURNAMEN</h2>
+  <div class="card-section">
+    <img src="turnamen kosong.jpeg" class="poster">
+    <p class="desc">Belum Tersedia.</p>
+    <a href="#" class="btn-glow">Daftar Sekarang</a>
+  </div>
+</section>
+
+<section id="kontak" class="fade-up">
+  <h2 class="section-title">Hubungi Kami</h2>
+  <div class="sosial">
+    <a href="#"><i class="fab fa-tiktok"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="mailto:email@email.com"><i class="fa fa-envelope"></i></a>
+    <a href="https://wa.me/6281216814560"><i class="fab fa-whatsapp"></i></a>
+  </div>
+</section>
+
+<footer>© 2025 Mze Store. Website Terpercaya.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
